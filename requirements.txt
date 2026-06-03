@@ -1,0 +1,22 @@
+# 密集匹配可视化程序依赖
+# Stereo Matching Visualization Application Dependencies
+
+# 核心依赖
+PySide6>=6.5.0           # Qt for Python - GUI框架
+opencv-python>=4.8.0     # OpenCV - 图像处理和计算机视觉
+numpy>=1.24.0            # NumPy - 数值计算
+Pillow>=10.0.0           # PIL/Pillow - 图像处理
+
+# 科学计算
+scipy>=1.10.0            # SciPy - 科学计算
+
+# 深度学习（可选，用于IGEV-Stereo等网络）
+torch>=2.0.0             # PyTorch - 深度学习框架
+torchvision>=0.15.0      # PyTorch Vision
+timm>=1.0.0              # PyTorch Image Models - 用于IGEV特征提取
+
+# 可视化
+matplotlib>=3.7.0       # Matplotlib - 绘图库
+
+# 日志
+colorlog>=6.7.0          # 彩色日志输出
